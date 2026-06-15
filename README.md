@@ -26,6 +26,8 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
+Aguarde alguns minutos para os serviços internos iniciarem completamente.
+
 Execução completa, variáveis e testes: [documentação VitePress](https://vitorjobs.github.io/infosistema-gestao-frotas-lab/).
 
 ## Preview
